@@ -1,0 +1,15 @@
+{
+  "name": "ocr-text-extractor",
+  "version": "1.0.0",
+  "description": "AI-powered OCR text extraction system",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step needed'"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
